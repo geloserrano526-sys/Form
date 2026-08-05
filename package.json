@@ -1,0 +1,13 @@
+{
+  "name": "photolokal-booking-form",
+  "version": "1.0.0",
+  "description": "Branded booking form for Photolokal with Email and SMS notification capabilities",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

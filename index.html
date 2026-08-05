@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhotoLokal Booking Form | Gelo Serrano Photography</title>
+  <meta name="description" content="Book your photography session with Gelo Serrano PhotoLokal. Affordable shots, priceless memories.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📸</text></svg>">
+</head>
+<body>
+
+  <!-- Top Navigation Header -->
+  <header class="navbar">
+    <a href="#" class="brand-container" aria-label="PhotoLokal Homepage">
+      <div class="brand-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+          <path d="M12 9c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3zm0 4.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+          <path d="M9 2L7.17 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2h-3.17L15 2H9zm3 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/>
+        </svg>
+      </div>
+      <div>
+        <div class="brand-subtitle-tag">GELO SERRANO</div>
+        <div class="brand-name">PhotoLokal</div>
+        <span class="brand-tagline">Affordable shots, priceless memories</span>
+      </div>
+    </a>
+
+    <!-- Social Media Header Icons -->
+    <div class="social-links-header">
+      <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="PhotoLokal Facebook" title="Follow PhotoLokal on Facebook">
+        <!-- Facebook Vector Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+        </svg>
+      </a>
+
+      <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="PhotoLokal TikTok" title="Follow PhotoLokal on TikTok">
+        <!-- TikTok Vector Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.96-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.82.57-1.31 1.56-1.31 2.56.02 1.05.61 2.05 1.53 2.54.95.52 2.14.52 3.08.01.89-.48 1.48-1.42 1.54-2.43.04-3.78.02-7.57.03-11.35z"/>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Section Grid -->
+  <main class="main-wrapper">
+    <div class="grid-container">
+
+      <!-- Booking Form -->
+      <section class="form-card" id="booking">
+        <div class="form-header">
+          <span class="form-header-badge">⚡ Instant Reservation</span>
+          <h1>Photolokal Booking Form</h1>
+          <p>Reserve your photoshoot date & time with Gelo Serrano. Responses dispatch to Email & SMS instantly.</p>
+        </div>
+
+        <form id="photolokalBookingForm" novalidate>
+          
+          <!-- Full Name -->
+          <div class="form-group">
+            <label for="fullName">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+              Full Name <span class="required-star">*</span>
+            </label>
+            <div class="input-control-wrapper">
+              <input type="text" id="fullName" name="fullName" placeholder="e.g. Maria Clara Santos" required>
+            </div>
+            <div class="input-hint"><span>Please provide your primary complete name</span></div>
+          </div>
+
+          <!-- Email Address & Phone Number -->
+          <div class="form-row">
+            <!-- Email Address -->
+            <div class="form-group">
+              <label for="email">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                Email Address <span class="required-star">*</span>
+              </label>
+              <div class="input-control-wrapper">
+                <input type="email" id="email" name="email" value="geloserrano526@gmail.com" required>
+              </div>
+              <div class="input-hint"><span>Target email for receipt</span></div>
+            </div>
+
+            <!-- Phone Number -->
+            <div class="form-group">
+              <label for="phone">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                Phone Number <span class="required-star">*</span>
+              </label>
+              <div class="input-control-wrapper">
+                <input type="tel" id="phone" name="phone" value="+63 9605895423" required>
+              </div>
+              <div class="input-hint"><span>SMS alert target number</span></div>
+            </div>
+          </div>
+
+          <!-- Date & Time Row -->
+          <div class="form-row">
+            <!-- Preferred Date -->
+            <div class="form-group">
+              <label for="preferredDate">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/></svg>
+                Preferred Date <span class="required-star">*</span>
+              </label>
+              <div class="input-control-wrapper">
+                <input type="date" id="preferredDate" name="preferredDate" required>
+              </div>
+            </div>
+
+            <!-- Preferred Time -->
+            <div class="form-group">
+              <label for="preferredTime">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+                Preferred Time <span class="required-star">*</span>
+              </label>
+              <div class="input-control-wrapper">
+                <input type="time" id="preferredTime" name="preferredTime" value="14:00" required>
+              </div>
+            </div>
+          </div>
+
+          <!-- Message / Special Request -->
+          <div class="form-group">
+            <label for="message">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
+              Message / Special Request
+            </label>
+            <div class="input-control-wrapper">
+              <textarea id="message" name="message" placeholder="Specify your desired photoshoot concept, location, portrait style, or special requests..."></textarea>
+            </div>
+            <div class="input-hint"><span>Optional details for your photographer</span></div>
+          </div>
+
+          <!-- Primary Submit Button -->
+          <button type="submit" class="btn-primary" id="submitBtn">
+            <span>Confirm Photolokal Booking</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+      </section>
+
+      <!-- Sidebar Ticket Live Preview -->
+      <aside class="ticket-sidebar">
+        <div class="ticket-card">
+          <span class="ticket-badge">Live Ticket Preview</span>
+          <h3>PhotoLokal Pass</h3>
+          <p class="subtitle">Gelo Serrano Photography</p>
+          
+          <div class="ticket-divider"></div>
+
+          <div class="ticket-details">
+            <div class="ticket-detail-item">
+              <span class="label-text">Client Name</span>
+              <span class="value-text" id="previewName">Enter your name...</span>
+            </div>
+
+            <div class="ticket-detail-item">
+              <span class="label-text">Date & Time</span>
+              <span class="value-text gold" id="previewDateTime">Not selected</span>
+            </div>
+
+            <div class="ticket-detail-item">
+              <span class="label-text">Email Target</span>
+              <span class="value-text" id="previewEmail">geloserrano526@gmail.com</span>
+            </div>
+
+            <div class="ticket-detail-item">
+              <span class="label-text">SMS Target</span>
+              <span class="value-text" id="previewPhone">+63 9605895423</span>
+            </div>
+          </div>
+
+          <div class="notify-pills">
+            <div class="notify-pill-item">
+              <span class="notify-dot"></span>
+              <span>Email Dispatch to <strong>geloserrano526@gmail.com</strong></span>
+            </div>
+            <div class="notify-pill-item">
+              <span class="notify-dot"></span>
+              <span>SMS Alert to <strong>+63 9605895423</strong></span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Interactive Confirmation Overlay Modal -->
+  <div class="modal-overlay" id="confirmationModal" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <div class="modal-icon-success">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+        </svg>
+      </div>
+
+      <h2 class="modal-title">Booking Confirmed!</h2>
+      <p class="modal-subtitle">Thank you! Your PhotoLokal reservation with Gelo Serrano has been logged.</p>
+
+      <div class="modal-ref-box">
+        <div class="modal-ref-label">Booking Reference Code</div>
+        <div class="modal-ref-code" id="modalRefCode">PL-849201</div>
+      </div>
+
+      <div class="notification-status-list">
+        <div class="status-item">
+          <span class="status-check">✓</span>
+          <div>Email notification sent to <strong>geloserrano526@gmail.com</strong></div>
+        </div>
+        <div class="status-item">
+          <span class="status-check">✓</span>
+          <div>SMS alert sent to <strong>+63 9605895423</strong></div>
+        </div>
+        <div class="status-item">
+          <span class="status-check">✓</span>
+          <div>PhotoLokal calendar schedule locked</div>
+        </div>
+      </div>
+
+      <button type="button" class="btn-secondary" id="modalCloseBtn">Done & Close</button>
+    </div>
+  </div>
+
+  <!-- Footer with Social Icons -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span>📸 PhotoLokal | Gelo Serrano</span>
+      </div>
+      <p style="font-size: 0.9rem;">Affordable shots, priceless memories.</p>
+      
+      <!-- Footer Social Icons -->
+      <div class="social-links-footer">
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="PhotoLokal Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+          </svg>
+        </a>
+
+        <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="PhotoLokal TikTok">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.96-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.82.57-1.31 1.56-1.31 2.56.02 1.05.61 2.05 1.53 2.54.95.52 2.14.52 3.08.01.89-.48 1.48-1.42 1.54-2.43.04-3.78.02-7.57.03-11.35z"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer-legal">
+        &copy; 2026 PhotoLokal | Gelo Serrano. All rights reserved. | <a href="mailto:geloserrano526@gmail.com">geloserrano526@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
