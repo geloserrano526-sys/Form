@@ -132,6 +132,42 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-body);
 }
 
+/* Home Button Style */
+.home-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  background-color: var(--accent-bronze-soft);
+  color: #FFFFFF;
+  border: 1.5px solid var(--accent-bronze);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.88rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.home-btn svg {
+  fill: var(--accent-bronze);
+  transition: fill 0.3s ease, transform 0.3s ease;
+}
+
+.home-btn:hover {
+  background-color: var(--accent-bronze);
+  color: var(--bg-espresso);
+  border-color: var(--accent-bronze);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+}
+
+.home-btn:hover svg {
+  fill: var(--bg-espresso);
+  transform: scale(1.1);
+}
+
 /* Social Header Links */
 .social-links-header {
   display: flex;
