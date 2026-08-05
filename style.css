@@ -132,40 +132,39 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-body);
 }
 
-/* Home Button Style */
+/* Home Button Style - Minimalist & Clean */
 .home-btn {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 8px 18px;
-  background-color: var(--accent-bronze-soft);
-  color: #FFFFFF;
-  border: 1.5px solid var(--accent-bronze);
+  gap: 6px;
+  padding: 6px 14px;
+  background-color: rgba(255, 255, 255, 0.06);
+  color: var(--text-primary);
+  border: 1px solid var(--border-dark);
   border-radius: var(--radius-pill);
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: 0.88rem;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.85rem;
   text-decoration: none;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: all 0.25s ease;
 }
 
 .home-btn svg {
-  fill: var(--accent-bronze);
-  transition: fill 0.3s ease, transform 0.3s ease;
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  transition: transform 0.2s ease;
 }
 
 .home-btn:hover {
   background-color: var(--accent-bronze);
   color: var(--bg-espresso);
   border-color: var(--accent-bronze);
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-glow);
+  transform: translateY(-1px);
 }
 
 .home-btn:hover svg {
-  fill: var(--bg-espresso);
-  transform: scale(1.1);
+  transform: scale(1.05);
 }
 
 /* Social Header Links */
@@ -320,6 +319,17 @@ label svg {
   margin-left: 2px;
 }
 
+.lock-badge {
+  font-size: 0.72rem;
+  color: var(--accent-bronze);
+  background-color: var(--accent-bronze-soft);
+  border: 1px solid rgba(229, 169, 60, 0.25);
+  border-radius: var(--radius-pill);
+  padding: 2px 8px;
+  font-weight: 600;
+  margin-left: auto;
+}
+
 .input-control-wrapper {
   position: relative;
 }
@@ -341,6 +351,21 @@ textarea {
   transition: all 0.25s ease;
   outline: none;
   color-scheme: dark;
+}
+
+/* Readonly Locked Inputs */
+input[readonly] {
+  background-color: rgba(0, 0, 0, 0.25) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  color: #DDDDDD !important;
+  cursor: not-allowed;
+  user-select: none;
+  box-shadow: none !important;
+}
+
+input[readonly]:focus {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  box-shadow: none !important;
 }
 
 input[type="text"]::placeholder,
