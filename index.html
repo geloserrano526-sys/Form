@@ -77,30 +77,30 @@
             <div class="input-hint"><span>Please provide your primary complete name</span></div>
           </div>
 
-          <!-- Email Address & Phone Number (Readonly locked fields) -->
+          <!-- Client Email Address & Phone Number (Editable fillout fields for client contact info) -->
           <div class="form-row">
-            <!-- Email Address -->
+            <!-- Client Email Address -->
             <div class="form-group">
               <label for="email">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-                Email Address <span class="lock-badge">🔒 Locked</span>
+                Your Email Address <span class="required-star">*</span>
               </label>
               <div class="input-control-wrapper">
-                <input type="email" id="email" name="email" value="geloserrano526@gmail.com" readonly required>
+                <input type="email" id="email" name="email" placeholder="e.g. mariaclara@gmail.com" required>
               </div>
-              <div class="input-hint"><span>Preset recipient notification email</span></div>
+              <div class="input-hint"><span>Where Gelo Serrano can reply to you</span></div>
             </div>
 
-            <!-- Phone Number -->
+            <!-- Client Phone Number -->
             <div class="form-group">
               <label for="phone">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-                Phone Number <span class="lock-badge">🔒 Locked</span>
+                Your Phone Number <span class="required-star">*</span>
               </label>
               <div class="input-control-wrapper">
-                <input type="tel" id="phone" name="phone" value="+63 9605895423" readonly required>
+                <input type="tel" id="phone" name="phone" placeholder="e.g. +63 917 123 4567" required>
               </div>
-              <div class="input-hint"><span>Preset SMS alert target number</span></div>
+              <div class="input-hint"><span>For SMS confirmation & call updates</span></div>
             </div>
           </div>
 
@@ -170,13 +170,13 @@
             </div>
 
             <div class="ticket-detail-item">
-              <span class="label-text">Email Target</span>
-              <span class="value-text" id="previewEmail">geloserrano526@gmail.com</span>
+              <span class="label-text">Client Email</span>
+              <span class="value-text" id="previewEmail">Client Email...</span>
             </div>
 
             <div class="ticket-detail-item">
-              <span class="label-text">SMS Target</span>
-              <span class="value-text" id="previewPhone">+63 9605895423</span>
+              <span class="label-text">Client Phone</span>
+              <span class="value-text" id="previewPhone">Client Phone...</span>
             </div>
           </div>
 

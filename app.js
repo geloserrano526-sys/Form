@@ -44,8 +44,8 @@ document.addEventListener('DOMContentLoaded', () => {
     previewName.textContent = nameVal ? nameVal : 'Enter your name...';
 
     // Email & Phone
-    previewEmail.textContent = emailInput.value.trim() || 'geloserrano526@gmail.com';
-    previewPhone.textContent = phoneInput.value.trim() || '+63 9605895423';
+    previewEmail.textContent = emailInput.value.trim() || 'Client Email...';
+    previewPhone.textContent = phoneInput.value.trim() || 'Client Phone...';
 
     // Date & Time
     if (dateInput.value && timeInput.value) {
